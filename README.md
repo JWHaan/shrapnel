@@ -1,7 +1,9 @@
 # Blast Radius entry
 
-Schedules SQLGlot tests using evidence from the pinned revision. The runtime
-uses the Python standard library and does not execute or import patched code.
+Schedules SQLGlot tests using evidence from the pinned revision. The selector itself
+uses the Python standard library and does not execute or import patched code. The final
+version runs the scheduled tests against the patched code, so the patched code does run
+under test; only the selection step is kept free of it.
 
 ## How it works
 
